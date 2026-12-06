@@ -1,0 +1,10 @@
+job,cores,frac,rep,seconds,rows_out,host,spark,timestamp
+label,1,0.25,1,258.63,4377321,g003.mgmt.hellbender,3.5.1,2026-11-30T21:43:31
+label,1,0.25,2,256.7,4377321,g003.mgmt.hellbender,3.5.1,2026-11-30T21:47:48
+label,1,0.25,3,255.45,4377321,g003.mgmt.hellbender,3.5.1,2026-11-30T21:52:03
+label,1,0.5,1,495.19,8757078,g003.mgmt.hellbender,3.5.1,2026-11-30T22:00:19
+label,1,0.5,2,495.36,8757078,g003.mgmt.hellbender,3.5.1,2026-11-30T22:08:34
+label,1,0.5,3,491.87,8757078,g003.mgmt.hellbender,3.5.1,2026-11-30T22:16:46
+label,1,1.0,1,955.78,17516088,g003.mgmt.hellbender,3.5.1,2026-11-30T22:32:42
+label,1,1.0,2,956.45,17516088,g003.mgmt.hellbender,3.5.1,2026-11-30T22:48:38
+label,1,1.0,3,955.45,17516088,g003.mgmt.hellbender,3.5.1,2026-11-30T23:04:34
